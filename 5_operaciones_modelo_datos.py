@@ -1,4 +1,4 @@
-#Operaciones con el modelo de datos            
+#5.- Operaciones con el modelo de datos            
 def guardar_producto(self):
     pass
 

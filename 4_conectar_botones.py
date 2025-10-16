@@ -1,4 +1,4 @@
-#4.- Conectar botones
+#4.- Conectar botones a funciones
 
 #Botones para cambiar de página
 self.boton_agregar.clicked.connect(lambda: self.stackedWidget.setCurrentWidget(self.page_agregar))
